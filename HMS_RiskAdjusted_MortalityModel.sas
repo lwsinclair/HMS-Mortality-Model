@@ -1,5 +1,5 @@
 /***************************************************************************************
-Michigan Hospital Medicine Safety's Risk-adjusted Mortality Model
+Michigan Hospital Medicine Safety's Sepsis Initiative Mortality Model
 
 Description:
 This script includes the risk-adjusted 30-day mortality model described in:
