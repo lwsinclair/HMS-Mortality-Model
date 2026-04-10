@@ -7,8 +7,8 @@ This repository contains the implementation of the Michigan Hospital Medicine Sa
 Prescott HC, Heath M, Munroe ES, et al. Development and Validation of the Hospital Medicine Safety Sepsis Initiative Mortality Model. Chest. 2024;166(5):1035-1045. doi:10.1016/j.chest.2024.06.3769
 
 ## Contents
-- HMS_RiskAdjusted_MortalityModel.sas – SAS script to apply the model to new data
-- MortalityModelDataDictionary.xlsx – Definitions and variable names for all required variables
+1. HMS_RiskAdjusted_MortalityModel.sas – SAS script to apply the model to new data
+2. MortalityModelDataDictionary.xlsx – Definitions and variable names for all required variables
 
 ## How to Use
 1. Load your dataset into SAS as input_data
