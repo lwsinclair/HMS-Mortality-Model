@@ -1,4 +1,4 @@
-## Michigan Hospital Medicine Safety's Risk-adjusted 30-day Mortality Model
+## Michigan Hospital Medicine Safety's Sepsis Initiative Mortality Model
 
 ## Overview
 This repository contains the implementation of the Michigan Hospital Medicine Safety's risk-adjusted 30-day mortality model.
