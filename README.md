@@ -3,7 +3,7 @@
 ## Overview
 This repository contains the implementation of the Michigan Hospital Medicine Safety's risk-adjusted 30-day mortality model used in the sepsis initiative.
 
-## Citation
+## When using this resource, please cite
 Prescott HC, Heath M, Munroe ES, et al. Development and Validation of the Hospital Medicine Safety Sepsis Initiative Mortality Model. Chest. 2024;166(5):1035-1045. doi:10.1016/j.chest.2024.06.3769
 
 ## Contents
