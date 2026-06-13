@@ -1,0 +1,55 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA input_data
+
+NOTE: Processing inline DATALINES (140 lines)
+
+NOTE: Read 140 rows from DATALINES.
+NOTE: Wrote input_data (140 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: Output dataset pctls5_deriv_creat has 1 observations and 5 variables.
+NOTE: DATA _null5_deriv_creat
+
+
+NOTE: Read 1 rows from pctls5_deriv_creat.
+NOTE: Wrote _null5_deriv_creat (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: creatinine knots = 1.8,0.8,2.7,3.6,4.3
+NOTE: PROC UNIVARIATE
+NOTE: Output dataset pctls5_deriv_lact has 1 observations and 5 variables.
+NOTE: DATA _null5_deriv_lact
+
+
+NOTE: Read 1 rows from pctls5_deriv_lact.
+NOTE: Wrote _null5_deriv_lact (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: lactate knots = 2.3,1.3,3.7,5.7,6.4
+NOTE: PROC UNIVARIATE
+NOTE: Output dataset pctls4_deriv_age has 1 observations and 4 variables.
+NOTE: DATA _null4_deriv_age
+
+
+NOTE: Read 1 rows from pctls4_deriv_age.
+NOTE: Wrote _null4_deriv_age (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: age knots = 53.5,36,67,88
+NOTE: PROC PRINT data=pctls5_deriv_creat
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+NOTE: PROC PRINT data=pctls5_deriv_lact
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+NOTE: PROC PRINT data=pctls4_deriv_age
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables

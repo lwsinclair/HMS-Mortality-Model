@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-13T16:09:53+07:00",
+  "_captured_run_id": "r_019ec03e09e277f2b9167c37721957f0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC LOGISTIC data=input_data",
+    "NOTE: SCORE output dataset predicted_output written with 100 observations.",
+    "Convergence criterion (GCONV=1E-8) satisfied."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

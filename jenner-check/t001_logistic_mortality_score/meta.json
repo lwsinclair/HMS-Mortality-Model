@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_logistic_mortality_score",
+  "source_file": "HMS_RiskAdjusted_MortalityModel.sas",
+  "source_blob_sha": "77f2858358a9cc90b1f351fd480f92d3105f2acc",
+  "source_commit": "2a6240bd33b84afa8f87bc9bb37d4c18657f2983",
+  "tier": "mock_data",
+  "notes": "Final risk-adjusted PROC LOGISTIC + SCORE from the HMS mortality model. CLASS coding and 30-day-mortality event modeling are the authors'; the EFFECT/spline knot machinery is exercised separately. input_data is a 140-row synthetic sample matching MortalityModelDataDictionary.xlsx variable names/coding (no patient data). Converges cleanly, writes predicted_output via SCORE."
+}

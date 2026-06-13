@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_spline_knot_derivation",
+  "source_file": "HMS_RiskAdjusted_MortalityModel.sas",
+  "source_blob_sha": "77f2858358a9cc90b1f351fd480f92d3105f2acc",
+  "source_commit": "2a6240bd33b84afa8f87bc9bb37d4c18657f2983",
+  "tier": "mock_data",
+  "notes": "DEFINE SPLINE KNOTS section: PROC UNIVARIATE pctlpts derives percentile cutpoints for creatinine/lactate (5-knot) and age (4-knot), then a DATA step assembles each into a comma-separated knot macro variable. Authors' exact derivation workflow. Macro-var assembly uses catx(of p_:) name-prefix varlist; input_data is a 140-row synthetic sample matching the data dictionary (no patient data)."
+}

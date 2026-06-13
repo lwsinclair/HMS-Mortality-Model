@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-13T16:11:07+07:00",
+  "_captured_run_id": "r_019ec03f6b517852bd9c17261efc1543",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: creatinine knots = 1.8,0.8,2.7,3.6,4.3",
+    "NOTE: lactate knots = 2.3,1.3,3.7,5.7,6.4",
+    "NOTE: age knots = 53.5,36,67,88"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

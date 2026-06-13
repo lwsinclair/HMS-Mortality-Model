@@ -1,0 +1,118 @@
+                                     
+---------------------------  --------
+Number of Observations Read       100
+Number of Observations Used       100
+
+               Response Profile                
+  Probability modeled is mortality_30day='1'   
+
+Ordered Value  mortality_30day  Total Frequency
+-------------  ---------------  ---------------
+            1  0                             81
+            2  1                             19
+
+          Class Level Information           
+
+Class                  Levels  Values       
+-------------------  --------  -------------
+max_temp                    7  0 1 2 3 4 5 6
+max_RR                      5  1 2 3 4 5    
+max_HR                      5  1 2 3 4 5    
+min_sysBP                   3  1 2 3        
+vaso_6hrs                   2  0 1          
+mechvent_6hr                2  0 1          
+alter_mental_status         2  0 1          
+covid_pos                   2  0 1          
+KidneyDisease               2  0 1          
+Metastatic                  2  0 1          
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: mortality_30day
+
+Criterion     Value
+---------  --------
+AIC         108.002
+-2 Log L     54.002
+SC          178.341
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter            Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-------------------  --------  --------------  ---------------  ----------
+Intercept             -3.7082          3.4559           1.1513      0.2833
+creatinine_high       -0.1043          0.4402           0.0561      0.8127
+lactate_high           0.6090          0.2611           5.4386      0.0197
+platelets_low         -0.0217          0.0082           7.0012      0.0081
+age                    0.0543          0.0327           2.7485      0.0973
+max_temp              -0.3416          1.6778           0.0415      0.8387
+max_temp              -0.0491          1.4326           0.0012      0.9727
+max_temp              -2.6746          2.0106           1.7696      0.1834
+max_temp              -0.8642          1.7492           0.2441      0.6213
+max_temp              -0.2454          1.6469           0.0222      0.8816
+max_temp              -0.3790          1.1858           0.1022      0.7493
+max_RR                 3.3832          2.0222           2.7991      0.0943
+max_RR                 3.5660          1.7616           4.0978      0.0429
+max_RR                 2.0314          1.5379           1.7448      0.1865
+max_RR                 2.1416          1.6268           1.7331      0.1880
+max_HR                 0.4183          1.5107           0.0767      0.7819
+max_HR                -2.1340          2.0078           1.1297      0.2878
+max_HR                -0.1444          1.7225           0.0070      0.9332
+max_HR                -1.4771          1.4537           1.0325      0.3096
+min_sysBP             -2.3648          1.2600           3.5222      0.0606
+min_sysBP             -2.0734          1.2468           2.7656      0.0963
+vaso_6hrs             -0.2118          1.0348           0.0419      0.8378
+mechvent_6hr           2.5646          1.0890           5.5465      0.0185
+alter_mental_status   -0.2858          0.9774           0.0855      0.7699
+covid_pos             -1.2846          1.2897           0.9921      0.3192
+KidneyDisease          0.9096          0.9278           0.9611      0.3269
+Metastatic             0.5527          1.0927           0.2559      0.6130
+
+                          Odds Ratio Estimates                           
+
+Effect               Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+-------------------  --------------  -----------------  -----------------
+creatinine_high               0.901              0.380              2.135
+lactate_high                  1.839              1.102              3.067
+platelets_low                 0.979              0.963              0.994
+age                           1.056              0.990              1.126
+max_temp                      0.711              0.027             19.044
+max_temp                      0.952              0.057             15.780
+max_temp                      0.069              0.001              3.547
+max_temp                      0.421              0.014             12.991
+max_temp                      0.782              0.031             19.736
+max_temp                      0.685              0.067              6.994
+max_RR                       29.465              0.560           1550.903
+max_RR                       35.374              1.120           1117.268
+max_RR                        7.625              0.374            155.327
+max_RR                        8.513              0.351            206.447
+max_HR                        1.519              0.079             29.351
+max_HR                        0.118              0.002              6.057
+max_HR                        0.866              0.030             25.322
+max_HR                        0.228              0.013              3.943
+min_sysBP                     0.094              0.008              1.111
+min_sysBP                     0.126              0.011              1.448
+vaso_6hrs                     0.809              0.106              6.149
+mechvent_6hr                 12.996              1.538            109.831
+alter_mental_status           0.751              0.111              5.103
+covid_pos                     0.277              0.022              3.466
+KidneyDisease                 2.483              0.403             15.304
+Metastatic                    1.738              0.204             14.797
+
+
+  Obs  AGE  CREATININE_HIGH  LACTATE_HIGH  MORTALITY_30DAY           P_1
+-----  ---  ---------------  ------------  ---------------  ------------
+    1   80                3           5.2                0  0.0466541369
+    2   77              2.2             2                0  0.0597779235
+    3   46              3.4           2.7                1  0.5313445404
+    4   55              3.5           2.3                0   0.148452763
+    5   47              2.2           6.2                0  0.5039337802
+    6   49              3.9           1.3                0  0.0049683065
+    7   46                3           5.4                0  0.0012665307
+    8   70              0.6           5.6                0  0.0127535784
+
+... 92 more observations (showing 8 of 100)
+

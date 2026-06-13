@@ -1,0 +1,24 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA input_data
+
+NOTE: Processing inline DATALINES (140 lines)
+
+NOTE: Read 140 rows from DATALINES.
+NOTE: Wrote input_data (140 rows, 30 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LOGISTIC data=input_data
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: SCORE output dataset predicted_output written with 100 observations.
+NOTE: ODS plot written: logistic_oddsratio.spec.json
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC PRINT data=predicted_output
+
+NOTE: PROC PRINT completed: 8 observations printed, 5 variables
